@@ -81,3 +81,10 @@ For more info, see [Deploying Modules with Liferay IDE](https://dev.liferay.com/
 Copy the theme's JAR file from the theme's `build/libs` directory to the `deploy` directory on the server. For both the dev and prod servers, the path is `/webapps/liferay-4p/liferay-dxp-digital-enterprise-7.0-sp4/deploy`.
 
 Update permissions on the remote JAR file to make it writable -- 646 should work.
+
+Watch the logs to make sure the module has been successfully deployed. You should see lines similar to this in the logs:
+
+    17:46:25,631 INFO  [fileinstall-/webapps/liferay-2p/liferay-dxp-digital-enterprise-7.0-sp2/osgi/modules][BundleStartStopLogger:38] STOPPED custom.services-api_1.0.0 [536]
+    17:46:25,784 INFO  [fileinstall-/webapps/liferay-2p/liferay-dxp-digital-enterprise-7.0-sp2/osgi/modules][BundleStartStopLogger:38] STOPPED custom.services-service_1.0.0 [537]
+    17:46:26,137 INFO  [Refresh Thread: Equinox Container: a0e0c2f0-0a73-0017-15d1-964ebca560be][BundleStartStopLogger:35] STARTED custom.services-api_1.0.0 [536]
+    17:46:26,565 INFO  [Refresh Thread: Equinox Container: a0e0c2f0-0a73-0017-15d1-964ebca560be][BundleStartStopLogger:35] STARTED custom.services-service_1.0.0 [537]
