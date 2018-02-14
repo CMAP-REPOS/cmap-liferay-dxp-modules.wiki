@@ -16,13 +16,13 @@ Module fragments extend existing Liferay modules by overriding their JSP files. 
 
 To troubleshoot module fragments, you will probably need to use the [Felix Gogo shell](https://dev.liferay.com/es/develop/reference/-/knowledge_base/7-0/using-the-felix-gogo-shell). 
 
-In the Gogo shell bundle list, module fragments should show up as either Installed or Resolved. If a module fragment is Installed, it means it has an unresolved dependency. You can use the diag command to find out what the problem is.
+In the Gogo shell bundle list, module fragments should show up as either Installed or Resolved. If a module fragment is Installed, it means it has an unresolved dependency. You can use the `diag` command to find out what the problem is.
 
-Sometimes, if frequently redeployed the same module fragment, it will not be resolved. You can usually fix this by removing and adding the module in the Server pane.
+Sometimes, if you have frequently redeployed the same module fragment, it will not be resolved. You can usually fix this by removing and adding the module in the Server pane.
 
 ### MVC Portlets
 
-MVC portals implement the Model View Controller (MVC) pattern and are used to read and write data. For more information about MVC portlets, see [Liferay MVC Portlet](https://dev.liferay.com/es/develop/tutorials/-/knowledge_base/7-0/liferay-mvc-portlet) in the Liferay documentation.
+MVC portlets implement the Model View Controller (MVC) pattern and are used to read and write data. For more information about MVC portlets, see [Liferay MVC Portlet](https://dev.liferay.com/es/develop/tutorials/-/knowledge_base/7-0/liferay-mvc-portlet) in the Liferay documentation.
 
 * **calendar-web-form-portlet**
 
@@ -38,7 +38,7 @@ These modules extend the JavaScript in Liferay web modules, using the Liferay AM
 
 * **calendar-web-js**
 
-  This project overrides the JavaScript in the Liferay Calendar Web module to customize add a few new features and customize its behavior.
+  This project overrides the JavaScript in the Liferay Calendar Web module to add a few new features and customize its behavior.
 
 **Important Note**: The version of the Liferay Calendar Web module in this instance of Liferay (com.liferay.calendar.web-1.0.25) is not the most recent version.
 
